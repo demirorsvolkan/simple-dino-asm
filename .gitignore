@@ -1,0 +1,13 @@
+
+*.list
+*.symbol
+*.debug
+*.~asm
+*_BKP*
+
+
+*.conf
+*.log
+
+Thumbs.db
+Desktop.ini
